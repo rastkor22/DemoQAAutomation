@@ -1,0 +1,28 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse / NetBeans (optional, safe to keep)
+.classpath
+.project
+.settings/
+nbproject/
+nbbuild/
+dist/
+
+# VS Code
+.vscode/
+
+# Test reports
+test-output/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
